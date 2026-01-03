@@ -1,0 +1,77 @@
+<html>
+
+<head>
+    <script type="text/javascript" src="myscript.js"></script>
+    <style>
+        /* Body styling */
+        body {
+            padding: 50px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to right, #f0f4f8, #d9e2ec);
+        }
+
+        /* Table styling */
+        table {
+            margin: auto;
+            border-collapse: collapse;
+            width: 80%;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        /* Header styling */
+        th {
+            background-color: #4a90e2;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-size: 16px;
+        }
+
+        /* Cell styling */
+        td {
+            background-color: aliceblue;
+            padding: 12px;
+            text-align: center;
+            font-size: 14px;
+            transition: background 0.3s;
+        }
+
+        /* Row hover effect */
+        tbody tr:hover td {
+            background-color: #d0e4ff;
+        }
+
+        /* Alternate row colors */
+        tbody tr:nth-child(even) td {
+            background-color: #e6f0ff;
+        }
+
+        tbody tr:nth-child(odd) td {
+            background-color: aliceblue;
+        }
+    </style>
+</head>
+
+<body>
+
+    <table align="center" border="1">
+        <tr align="center">
+            <th width="100">Course Id</th>
+            <th width="150">Course Name</th>
+            <th width="150">University</th>
+            <th width="140">Duration in Months</th>
+        </tr>
+
+        <tbody align="center" id="coursetable"></tbody> <!--Table body where rows will be inserted -->
+    </table>
+
+    <script type="text/javascript">
+        window.onload = function () {
+            showCourses();
+        };
+    </script>
+</body>
+
+</html>

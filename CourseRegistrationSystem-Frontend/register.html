@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register Course</title>
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #000000, #1f2933);
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card {
+            background-color: white;
+            width: 420px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+        }
+
+        h1 {
+            color: #facc15;
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            text-align: left;
+            font-weight: bold;
+            margin-top: 12px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 12px;
+            margin-top: 6px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 25px;
+            padding: 14px;
+            background-color: #4CAF50;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #1b5e20;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>🚀 Register a Course</h1>
+
+    <form action="http://localhost:8080/courses/register" method="post">
+
+        <label>Enter Your Name</label>
+        <input type="text" name="name" required>
+
+        <label>Enter Your Email</label>
+        <input type="email" name="emailId" required>
+
+        <label>Choose a Course</label>
+        <select name="courseName" required>
+            <option value="Java Essentials">Java Essentials</option>
+            <option value="SpringBoot">SpringBoot</option>
+            <option value="REST API">REST API</option>
+        </select>
+
+        <button type="submit">Submit</button>
+
+    </form>
+</div>
+
+</body>
+</html>
